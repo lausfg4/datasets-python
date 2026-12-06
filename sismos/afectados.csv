@@ -1,0 +1,2079 @@
+Entity,Code,Year,Earthquakes
+Afghanistan,AFG,1954,0
+Afghanistan,AFG,1956,2000
+Afghanistan,AFG,1972,15
+Afghanistan,AFG,1976,90000
+Afghanistan,AFG,1982,38000
+Afghanistan,AFG,1983,34503
+Afghanistan,AFG,1984,35
+Afghanistan,AFG,1991,7000
+Afghanistan,AFG,1992,0
+Afghanistan,AFG,1994,100330
+Afghanistan,AFG,1996,3250
+Afghanistan,AFG,1997,0
+Afghanistan,AFG,1998,149753
+Afghanistan,AFG,1999,91960
+Afghanistan,AFG,2001,270
+Afghanistan,AFG,2002,100891
+Afghanistan,AFG,2003,1001
+Afghanistan,AFG,2004,1040
+Afghanistan,AFG,2005,501
+Afghanistan,AFG,2006,935
+Afghanistan,AFG,2009,3309
+Afghanistan,AFG,2010,1070
+Afghanistan,AFG,2012,3548
+Afghanistan,AFG,2013,3531
+Afghanistan,AFG,2015,93132
+Afghanistan,AFG,2022,368627
+Afghanistan,AFG,2023,280435
+Afghanistan,AFG,2025,2716772
+Africa,OWID_AFR,1909,0
+Africa,OWID_AFR,1910,0
+Africa,OWID_AFR,1926,0
+Africa,OWID_AFR,1939,7630
+Africa,OWID_AFR,1946,0
+Africa,OWID_AFR,1954,134250
+Africa,OWID_AFR,1955,28
+Africa,OWID_AFR,1957,0
+Africa,OWID_AFR,1960,1250
+Africa,OWID_AFR,1961,0
+Africa,OWID_AFR,1963,5375
+Africa,OWID_AFR,1964,500
+Africa,OWID_AFR,1965,49350
+Africa,OWID_AFR,1966,9110
+Africa,OWID_AFR,1967,215
+Africa,OWID_AFR,1969,2136
+Africa,OWID_AFR,1980,930317
+Africa,OWID_AFR,1983,41436
+Africa,OWID_AFR,1985,0
+Africa,OWID_AFR,1987,3152
+Africa,OWID_AFR,1988,2257
+Africa,OWID_AFR,1989,62284
+Africa,OWID_AFR,1990,8006
+Africa,OWID_AFR,1992,95210
+Africa,OWID_AFR,1993,15
+Africa,OWID_AFR,1994,62789
+Africa,OWID_AFR,1995,69
+Africa,OWID_AFR,1997,46
+Africa,OWID_AFR,1999,15175
+Africa,OWID_AFR,2000,791
+Africa,OWID_AFR,2001,700
+Africa,OWID_AFR,2002,3893
+Africa,OWID_AFR,2003,210461
+Africa,OWID_AFR,2004,123813
+Africa,OWID_AFR,2005,6563
+Africa,OWID_AFR,2006,1795
+Africa,OWID_AFR,2008,17998
+Africa,OWID_AFR,2009,20736
+Africa,OWID_AFR,2014,12422
+Africa,OWID_AFR,2015,390
+Africa,OWID_AFR,2016,140191
+Africa,OWID_AFR,2020,15000
+Africa,OWID_AFR,2023,845674
+Africa,OWID_AFR,2025,142961
+Albania,ALB,1905,0
+Albania,ALB,1920,0
+Albania,ALB,1930,3048
+Albania,ALB,1931,0
+Albania,ALB,1942,110
+Albania,ALB,1962,154
+Albania,ALB,1967,134
+Albania,ALB,1979,350
+Albania,ALB,1982,5005
+Albania,ALB,1988,690
+Albania,ALB,1998,2100
+Albania,ALB,2009,150
+Albania,ALB,2019,207825
+Algeria,DZA,1910,0
+Algeria,DZA,1946,0
+Algeria,DZA,1954,134250
+Algeria,DZA,1960,1250
+Algeria,DZA,1965,49350
+Algeria,DZA,1967,215
+Algeria,DZA,1980,930317
+Algeria,DZA,1985,0
+Algeria,DZA,1987,3152
+Algeria,DZA,1988,257
+Algeria,DZA,1989,12184
+Algeria,DZA,1992,2250
+Algeria,DZA,1994,12789
+Algeria,DZA,1999,15175
+Algeria,DZA,2003,210461
+Algeria,DZA,2004,315
+Algeria,DZA,2006,319
+Algeria,DZA,2014,420
+Algeria,DZA,2020,15000
+American Samoa,ASM,2009,2500
+Argentina,ARG,1920,0
+Argentina,ARG,1944,155000
+Argentina,ARG,1977,40100
+Argentina,ARG,1985,45238
+Argentina,ARG,2002,727
+Argentina,ARG,2021,1814
+Armenia,ARM,1931,0
+Armenia,ARM,1997,15000
+Asia,OWID_ASI,1900,0
+Asia,OWID_ASI,1901,24
+Asia,OWID_ASI,1902,0
+Asia,OWID_ASI,1903,60000
+Asia,OWID_ASI,1904,2349
+Asia,OWID_ASI,1905,177
+Asia,OWID_ASI,1906,35918
+Asia,OWID_ASI,1907,0
+Asia,OWID_ASI,1909,3345
+Asia,OWID_ASI,1910,0
+Asia,OWID_ASI,1911,1266
+Asia,OWID_ASI,1912,18195
+Asia,OWID_ASI,1913,112
+Asia,OWID_ASI,1914,53640
+Asia,OWID_ASI,1915,0
+Asia,OWID_ASI,1916,2153
+Asia,OWID_ASI,1917,475
+Asia,OWID_ASI,1918,0
+Asia,OWID_ASI,1920,0
+Asia,OWID_ASI,1922,417
+Asia,OWID_ASI,1923,203733
+Asia,OWID_ASI,1924,12390
+Asia,OWID_ASI,1925,17628
+Asia,OWID_ASI,1927,213484
+Asia,OWID_ASI,1928,209
+Asia,OWID_ASI,1929,1121
+Asia,OWID_ASI,1930,27376
+Asia,OWID_ASI,1931,0
+Asia,OWID_ASI,1932,3440
+Asia,OWID_ASI,1933,150
+Asia,OWID_ASI,1934,0
+Asia,OWID_ASI,1935,282592
+Asia,OWID_ASI,1936,71516
+Asia,OWID_ASI,1937,200
+Asia,OWID_ASI,1938,6430
+Asia,OWID_ASI,1939,586557
+Asia,OWID_ASI,1940,64205
+Asia,OWID_ASI,1941,46172
+Asia,OWID_ASI,1942,0
+Asia,OWID_ASI,1943,44313
+Asia,OWID_ASI,1944,80573
+Asia,OWID_ASI,1945,22589
+Asia,OWID_ASI,1946,3884
+Asia,OWID_ASI,1947,0
+Asia,OWID_ASI,1948,339200
+Asia,OWID_ASI,1949,5422
+Asia,OWID_ASI,1950,50
+Asia,OWID_ASI,1951,162346
+Asia,OWID_ASI,1952,4976
+Asia,OWID_ASI,1953,50000
+Asia,OWID_ASI,1954,101
+Asia,OWID_ASI,1955,2113
+Asia,OWID_ASI,1956,2419
+Asia,OWID_ASI,1957,15119
+Asia,OWID_ASI,1958,4345
+Asia,OWID_ASI,1959,63
+Asia,OWID_ASI,1960,0
+Asia,OWID_ASI,1961,0
+Asia,OWID_ASI,1962,103000
+Asia,OWID_ASI,1963,18
+Asia,OWID_ASI,1964,110961
+Asia,OWID_ASI,1965,15000
+Asia,OWID_ASI,1966,129620
+Asia,OWID_ASI,1967,398941
+Asia,OWID_ASI,1968,107392
+Asia,OWID_ASI,1969,108992
+Asia,OWID_ASI,1970,94641
+Asia,OWID_ASI,1971,95556
+Asia,OWID_ASI,1972,28473
+Asia,OWID_ASI,1973,931
+Asia,OWID_ASI,1974,50273
+Asia,OWID_ASI,1975,53372
+Asia,OWID_ASI,1976,1137159
+Asia,OWID_ASI,1977,485436
+Asia,OWID_ASI,1978,47213
+Asia,OWID_ASI,1979,682309
+Asia,OWID_ASI,1980,260813
+Asia,OWID_ASI,1981,64769
+Asia,OWID_ASI,1982,464422
+Asia,OWID_ASI,1983,897032
+Asia,OWID_ASI,1984,766401
+Asia,OWID_ASI,1985,36279
+Asia,OWID_ASI,1986,24123
+Asia,OWID_ASI,1987,241972
+Asia,OWID_ASI,1988,21638336
+Asia,OWID_ASI,1989,270752
+Asia,OWID_ASI,1990,2438408
+Asia,OWID_ASI,1991,612658
+Asia,OWID_ASI,1992,657652
+Asia,OWID_ASI,1993,196389
+Asia,OWID_ASI,1994,657148
+Asia,OWID_ASI,1995,1820852
+Asia,OWID_ASI,1996,5379254
+Asia,OWID_ASI,1997,1184559
+Asia,OWID_ASI,1998,3642863
+Asia,OWID_ASI,1999,5348889
+Asia,OWID_ASI,2000,2419779
+Asia,OWID_ASI,2001,7764882
+Asia,OWID_ASI,2002,828801
+Asia,OWID_ASI,2003,3799589
+Asia,OWID_ASI,2004,3013428
+Asia,OWID_ASI,2005,6149800
+Asia,OWID_ASI,2006,3824478
+Asia,OWID_ASI,2007,682056
+Asia,OWID_ASI,2008,47481649
+Asia,OWID_ASI,2009,2956891
+Asia,OWID_ASI,2010,211363
+Asia,OWID_ASI,2011,1427242
+Asia,OWID_ASI,2012,1437376
+Asia,OWID_ASI,2013,7081135
+Asia,OWID_ASI,2014,2428057
+Asia,OWID_ASI,2015,6499346
+Asia,OWID_ASI,2016,604531
+Asia,OWID_ASI,2017,546477
+Asia,OWID_ASI,2018,2710686
+Asia,OWID_ASI,2019,1448355
+Asia,OWID_ASI,2020,111543
+Asia,OWID_ASI,2021,578561
+Asia,OWID_ASI,2022,3536462
+Asia,OWID_ASI,2023,26484981
+Asia,OWID_ASI,2024,360616
+Asia,OWID_ASI,2025,6024130
+Australia,AUS,1968,4290
+Australia,AUS,1989,2115
+Australia,AUS,1994,5025
+Austria,AUT,1998,0
+Azerbaijan,AZE,1998,700010
+Azerbaijan,AZE,1999,9168
+Azerbaijan,AZE,2000,3294
+Azerbaijan,AZE,2012,22499
+Bangladesh,BGD,1988,100
+Bangladesh,BGD,1989,100
+Bangladesh,BGD,1997,200
+Bangladesh,BGD,1999,15200
+Bangladesh,BGD,2000,1000
+Bangladesh,BGD,2003,2525
+Bangladesh,BGD,2004,0
+Bangladesh,BGD,2015,200
+Bangladesh,BGD,2016,70
+Bangladesh,BGD,2025,507
+Barbados,BRB,2007,1
+Belgium,BEL,1983,1030
+Belgium,BEL,1992,0
+Bhutan,BTN,2009,12
+Bhutan,BTN,2011,20016
+Bhutan,BTN,2021,502
+Bolivia,BOL,1994,0
+Bolivia,BOL,1998,18050
+Bosnia and Herzegovina,BIH,2022,1052
+Brazil,BRA,1986,23000
+Brazil,BRA,2007,286
+Bulgaria,BGR,1928,0
+Bulgaria,BGR,1977,165
+Bulgaria,BGR,1986,3060
+Bulgaria,BGR,1990,0
+Bulgaria,BGR,2006,527
+Bulgaria,BGR,2012,210
+Burundi,BDI,2004,120
+Canada,CAN,1928,0
+Chile,CHL,1906,0
+Chile,CHL,1922,0
+Chile,CHL,1928,0
+Chile,CHL,1939,58500
+Chile,CHL,1943,35
+Chile,CHL,1946,0
+Chile,CHL,1949,173
+Chile,CHL,1953,55
+Chile,CHL,1958,35
+Chile,CHL,1960,2003000
+Chile,CHL,1965,20350
+Chile,CHL,1966,3006
+Chile,CHL,1971,2348973
+Chile,CHL,1983,1524
+Chile,CHL,1985,1482275
+Chile,CHL,1987,5112
+Chile,CHL,1995,1833
+Chile,CHL,1997,53098
+Chile,CHL,2005,27645
+Chile,CHL,2007,25155
+Chile,CHL,2010,2671556
+Chile,CHL,2012,24297
+Chile,CHL,2014,513387
+Chile,CHL,2015,681499
+Chile,CHL,2019,780
+China,CHN,1902,0
+China,CHN,1905,0
+China,CHN,1906,10000
+China,CHN,1907,0
+China,CHN,1909,0
+China,CHN,1913,112
+China,CHN,1915,0
+China,CHN,1917,0
+China,CHN,1918,0
+China,CHN,1920,0
+China,CHN,1923,0
+China,CHN,1924,0
+China,CHN,1925,1500
+China,CHN,1927,133894
+China,CHN,1930,0
+China,CHN,1931,0
+China,CHN,1933,150
+China,CHN,1935,0
+China,CHN,1936,70576
+China,CHN,1937,0
+China,CHN,1940,64205
+China,CHN,1941,32168
+China,CHN,1942,0
+China,CHN,1945,30
+China,CHN,1948,7200
+China,CHN,1949,5067
+China,CHN,1951,149450
+China,CHN,1952,4170
+China,CHN,1955,113
+China,CHN,1967,2085
+China,CHN,1969,53810
+China,CHN,1970,0
+China,CHN,1973,840
+China,CHN,1974,0
+China,CHN,1975,0
+China,CHN,1976,164000
+China,CHN,1979,574636
+China,CHN,1981,25850
+China,CHN,1982,5
+China,CHN,1983,18700
+China,CHN,1985,16400
+China,CHN,1986,290
+China,CHN,1987,187169
+China,CHN,1988,1320424
+China,CHN,1989,246042
+China,CHN,1990,64335
+China,CHN,1991,283350
+China,CHN,1992,16000
+China,CHN,1993,142650
+China,CHN,1994,6645
+China,CHN,1995,1025493
+China,CHN,1996,5311360
+China,CHN,1997,775224
+China,CHN,1998,1184945
+China,CHN,1999,3036807
+China,CHN,2000,2105050
+China,CHN,2001,503124
+China,CHN,2002,65878
+China,CHN,2003,3146942
+China,CHN,2004,436930
+China,CHN,2005,634009
+China,CHN,2006,411548
+China,CHN,2007,329
+China,CHN,2008,47369797
+China,CHN,2009,69885
+China,CHN,2010,177540
+China,CHN,2011,229459
+China,CHN,2012,978858
+China,CHN,2013,3519817
+China,CHN,2014,2394973
+China,CHN,2015,221603
+China,CHN,2016,51320
+China,CHN,2017,251457
+China,CHN,2018,30024
+China,CHN,2019,292574
+China,CHN,2020,3324
+China,CHN,2021,90840
+China,CHN,2022,200254
+China,CHN,2023,609789
+China,CHN,2024,12572
+China,CHN,2025,62525
+Colombia,COL,1906,0
+Colombia,COL,1923,0
+Colombia,COL,1936,0
+Colombia,COL,1950,40000
+Colombia,COL,1958,46
+Colombia,COL,1962,300
+Colombia,COL,1967,40200
+Colombia,COL,1970,3006
+Colombia,COL,1974,0
+Colombia,COL,1979,11642
+Colombia,COL,1981,0
+Colombia,COL,1983,36200
+Colombia,COL,1991,867
+Colombia,COL,1992,1635
+Colombia,COL,1993,3071
+Colombia,COL,1994,37416
+Colombia,COL,1995,18201
+Colombia,COL,1999,1205933
+Colombia,COL,2000,430
+Colombia,COL,2004,8538
+Colombia,COL,2007,175
+Colombia,COL,2008,1754
+Colombia,COL,2013,10015
+Colombia,COL,2015,41236
+Colombia,COL,2025,1651
+Comoros,COM,2014,10000
+Costa Rica,CRI,1910,0
+Costa Rica,CRI,1952,0
+Costa Rica,CRI,1955,0
+Costa Rica,CRI,1973,3745
+Costa Rica,CRI,1983,5535
+Costa Rica,CRI,1990,14609
+Costa Rica,CRI,1991,10569
+Costa Rica,CRI,1993,240
+Costa Rica,CRI,2003,135
+Costa Rica,CRI,2004,280
+Costa Rica,CRI,2009,128618
+Costa Rica,CRI,2012,762
+Croatia,HRV,1996,2000
+Croatia,HRV,2020,228349
+Cuba,CUB,1976,8
+Cuba,CUB,1992,5869
+Cuba,CUB,2024,6007
+Cyprus,CYP,1953,2600
+Cyprus,CYP,1995,1865
+Democratic Republic of Congo,COD,1966,3600
+Democratic Republic of Congo,COD,1992,311
+Democratic Republic of Congo,COD,2005,1505
+Democratic Republic of Congo,COD,2008,17355
+Democratic Republic of Congo,COD,2015,390
+Dominica,DMA,2004,100
+Dominican Republic,DOM,1946,0
+Dominican Republic,DOM,2003,2015
+East Timor,TLS,2015,2003
+Ecuador,ECU,1924,0
+Ecuador,ECU,1942,0
+Ecuador,ECU,1949,100000
+Ecuador,ECU,1970,88112
+Ecuador,ECU,1976,20000
+Ecuador,ECU,1980,40
+Ecuador,ECU,1987,150006
+Ecuador,ECU,1990,6510
+Ecuador,ECU,1995,890
+Ecuador,ECU,1996,30705
+Ecuador,ECU,1998,2040
+Ecuador,ECU,2016,389511
+Ecuador,ECU,2019,264
+Ecuador,ECU,2021,39
+Ecuador,ECU,2022,7804
+Ecuador,ECU,2023,127416
+Ecuador,ECU,2025,8512
+Egypt,EGY,1926,0
+Egypt,EGY,1955,28
+Egypt,EGY,1969,551
+Egypt,EGY,1992,92649
+Egypt,EGY,1995,69
+Egypt,EGY,2002,250
+El Salvador,SLV,1936,0
+El Salvador,SLV,1951,0
+El Salvador,SLV,1965,139720
+El Salvador,SLV,1982,32500
+El Salvador,SLV,1986,770000
+El Salvador,SLV,2001,1590550
+El Salvador,SLV,2005,751
+El Salvador,SLV,2006,16470
+El Salvador,SLV,2018,2500
+El Salvador,SLV,2019,160
+Ethiopia,ETH,1961,0
+Ethiopia,ETH,1969,585
+Ethiopia,ETH,2025,142961
+Europe,OWID_EUR,1902,142652
+Europe,OWID_EUR,1904,1620
+Europe,OWID_EUR,1905,22100
+Europe,OWID_EUR,1908,150000
+Europe,OWID_EUR,1909,0
+Europe,OWID_EUR,1911,0
+Europe,OWID_EUR,1913,0
+Europe,OWID_EUR,1914,669
+Europe,OWID_EUR,1915,0
+Europe,OWID_EUR,1920,0
+Europe,OWID_EUR,1923,0
+Europe,OWID_EUR,1928,0
+Europe,OWID_EUR,1930,13256
+Europe,OWID_EUR,1931,0
+Europe,OWID_EUR,1932,22641
+Europe,OWID_EUR,1933,0
+Europe,OWID_EUR,1934,0
+Europe,OWID_EUR,1940,0
+Europe,OWID_EUR,1942,110
+Europe,OWID_EUR,1943,0
+Europe,OWID_EUR,1945,0
+Europe,OWID_EUR,1946,0
+Europe,OWID_EUR,1947,35020
+Europe,OWID_EUR,1948,11375
+Europe,OWID_EUR,1949,0
+Europe,OWID_EUR,1952,0
+Europe,OWID_EUR,1953,143877
+Europe,OWID_EUR,1954,200
+Europe,OWID_EUR,1955,26582
+Europe,OWID_EUR,1956,170
+Europe,OWID_EUR,1962,30154
+Europe,OWID_EUR,1963,3300
+Europe,OWID_EUR,1964,1000
+Europe,OWID_EUR,1965,30453
+Europe,OWID_EUR,1966,126173
+Europe,OWID_EUR,1967,39687
+Europe,OWID_EUR,1968,78211
+Europe,OWID_EUR,1969,286196
+Europe,OWID_EUR,1971,4220
+Europe,OWID_EUR,1972,450
+Europe,OWID_EUR,1976,250228
+Europe,OWID_EUR,1977,386465
+Europe,OWID_EUR,1978,601235
+Europe,OWID_EUR,1979,315530
+Europe,OWID_EUR,1980,434717
+Europe,OWID_EUR,1981,81200
+Europe,OWID_EUR,1982,12055
+Europe,OWID_EUR,1983,36647
+Europe,OWID_EUR,1984,29685
+Europe,OWID_EUR,1985,9596
+Europe,OWID_EUR,1986,278418
+Europe,OWID_EUR,1988,1642715
+Europe,OWID_EUR,1989,12051
+Europe,OWID_EUR,1990,27985
+Europe,OWID_EUR,1991,262350
+Europe,OWID_EUR,1992,1545
+Europe,OWID_EUR,1993,2121
+Europe,OWID_EUR,1994,2342
+Europe,OWID_EUR,1995,31575
+Europe,OWID_EUR,1996,3500
+Europe,OWID_EUR,1997,38100
+Europe,OWID_EUR,1998,4805
+Europe,OWID_EUR,1999,126419
+Europe,OWID_EUR,2000,19907
+Europe,OWID_EUR,2001,300
+Europe,OWID_EUR,2002,9809
+Europe,OWID_EUR,2003,2037
+Europe,OWID_EUR,2004,893
+Europe,OWID_EUR,2006,12567
+Europe,OWID_EUR,2007,29513
+Europe,OWID_EUR,2008,8943
+Europe,OWID_EUR,2009,72150
+Europe,OWID_EUR,2010,27030
+Europe,OWID_EUR,2011,15300
+Europe,OWID_EUR,2012,25610
+Europe,OWID_EUR,2013,1800
+Europe,OWID_EUR,2014,77025
+Europe,OWID_EUR,2016,30273
+Europe,OWID_EUR,2017,3504
+Europe,OWID_EUR,2019,208579
+Europe,OWID_EUR,2020,229268
+Europe,OWID_EUR,2021,5047
+Europe,OWID_EUR,2022,1052
+Europe,OWID_EUR,2023,4417
+Europe,OWID_EUR,2025,169
+European Union (27),OWID_EU27,1904,1620
+European Union (27),OWID_EU27,1905,22100
+European Union (27),OWID_EU27,1908,150000
+European Union (27),OWID_EU27,1909,0
+European Union (27),OWID_EU27,1913,0
+European Union (27),OWID_EU27,1914,669
+European Union (27),OWID_EU27,1915,0
+European Union (27),OWID_EU27,1920,0
+European Union (27),OWID_EU27,1928,0
+European Union (27),OWID_EU27,1930,10000
+European Union (27),OWID_EU27,1932,22641
+European Union (27),OWID_EU27,1933,0
+European Union (27),OWID_EU27,1934,0
+European Union (27),OWID_EU27,1940,0
+European Union (27),OWID_EU27,1945,0
+European Union (27),OWID_EU27,1947,35020
+European Union (27),OWID_EU27,1948,11375
+European Union (27),OWID_EU27,1953,143877
+European Union (27),OWID_EU27,1954,200
+European Union (27),OWID_EU27,1955,26582
+European Union (27),OWID_EU27,1956,170
+European Union (27),OWID_EU27,1962,30000
+European Union (27),OWID_EU27,1964,1000
+European Union (27),OWID_EU27,1965,30453
+European Union (27),OWID_EU27,1966,26173
+European Union (27),OWID_EU27,1967,17683
+European Union (27),OWID_EU27,1968,63181
+European Union (27),OWID_EU27,1969,80
+European Union (27),OWID_EU27,1971,4220
+European Union (27),OWID_EU27,1972,450
+European Union (27),OWID_EU27,1976,250222
+European Union (27),OWID_EU27,1977,386465
+European Union (27),OWID_EU27,1978,601000
+European Union (27),OWID_EU27,1979,5000
+European Union (27),OWID_EU27,1980,429617
+European Union (27),OWID_EU27,1981,81156
+European Union (27),OWID_EU27,1982,7050
+European Union (27),OWID_EU27,1983,22647
+European Union (27),OWID_EU27,1984,9585
+European Union (27),OWID_EU27,1986,48360
+European Union (27),OWID_EU27,1988,25
+European Union (27),OWID_EU27,1990,3477
+European Union (27),OWID_EU27,1991,5850
+European Union (27),OWID_EU27,1992,1545
+European Union (27),OWID_EU27,1993,2121
+European Union (27),OWID_EU27,1995,30825
+European Union (27),OWID_EU27,1996,3500
+European Union (27),OWID_EU27,1997,38100
+European Union (27),OWID_EU27,1998,2705
+European Union (27),OWID_EU27,1999,115159
+European Union (27),OWID_EU27,2000,600
+European Union (27),OWID_EU27,2001,300
+European Union (27),OWID_EU27,2002,9709
+European Union (27),OWID_EU27,2003,232
+European Union (27),OWID_EU27,2004,755
+European Union (27),OWID_EU27,2006,527
+European Union (27),OWID_EU27,2008,3708
+European Union (27),OWID_EU27,2009,72000
+European Union (27),OWID_EU27,2011,15300
+European Union (27),OWID_EU27,2012,25610
+European Union (27),OWID_EU27,2013,1800
+European Union (27),OWID_EU27,2014,77025
+European Union (27),OWID_EU27,2016,30173
+European Union (27),OWID_EU27,2017,3504
+European Union (27),OWID_EU27,2019,754
+European Union (27),OWID_EU27,2020,229268
+European Union (27),OWID_EU27,2021,5047
+European Union (27),OWID_EU27,2023,752
+Fiji,FJI,1990,0
+France,FRA,1909,0
+France,FRA,1967,1100
+France,FRA,2019,754
+France,FRA,2023,752
+Georgia,GEO,1991,3740
+Georgia,GEO,1992,10
+Georgia,GEO,2002,19156
+Georgia,GEO,2009,7306
+Germany,DEU,1992,1525
+Germany,DEU,2004,150
+Ghana,GHA,1939,7630
+Greece,GRC,1904,1620
+Greece,GRC,1914,0
+Greece,GRC,1928,0
+Greece,GRC,1932,22641
+Greece,GRC,1947,35020
+Greece,GRC,1948,11375
+Greece,GRC,1953,141277
+Greece,GRC,1954,200
+Greece,GRC,1955,26582
+Greece,GRC,1956,100
+Greece,GRC,1965,30453
+Greece,GRC,1966,26173
+Greece,GRC,1967,16583
+Greece,GRC,1968,7618
+Greece,GRC,1978,600100
+Greece,GRC,1980,17
+Greece,GRC,1981,80850
+Greece,GRC,1983,487
+Greece,GRC,1986,45300
+Greece,GRC,1988,25
+Greece,GRC,1990,61
+Greece,GRC,1993,2121
+Greece,GRC,1995,28960
+Greece,GRC,1996,1500
+Greece,GRC,1999,115139
+Greece,GRC,2000,600
+Greece,GRC,2001,300
+Greece,GRC,2002,167
+Greece,GRC,2008,3708
+Greece,GRC,2014,77025
+Greece,GRC,2017,851
+Greece,GRC,2020,919
+Greece,GRC,2021,5047
+Guadeloupe,GLP,2004,153
+Guam,GUM,1993,71
+Guatemala,GTM,1902,0
+Guatemala,GTM,1917,0
+Guatemala,GTM,1976,4993000
+Guatemala,GTM,1979,2040
+Guatemala,GTM,1985,5000
+Guatemala,GTM,1986,2500
+Guatemala,GTM,1988,2050
+Guatemala,GTM,1991,23890
+Guatemala,GTM,1999,280
+Guatemala,GTM,2001,152
+Guatemala,GTM,2011,400
+Guatemala,GTM,2012,1321742
+Guatemala,GTM,2013,572
+Guatemala,GTM,2014,94783
+Guatemala,GTM,2017,3601
+Guatemala,GTM,2022,31302
+Guatemala,GTM,2025,29100
+Guinea,GIN,1983,41436
+Haiti,HTI,1952,0
+Haiti,HTI,2010,3700000
+Haiti,HTI,2018,39336
+Haiti,HTI,2021,702763
+Haiti,HTI,2022,1017
+High-income countries,OWID_HIC,1901,24
+High-income countries,OWID_HIC,1903,0
+High-income countries,OWID_HIC,1904,3969
+High-income countries,OWID_HIC,1905,22277
+High-income countries,OWID_HIC,1906,110482
+High-income countries,OWID_HIC,1908,150000
+High-income countries,OWID_HIC,1909,3345
+High-income countries,OWID_HIC,1910,0
+High-income countries,OWID_HIC,1911,1266
+High-income countries,OWID_HIC,1913,0
+High-income countries,OWID_HIC,1914,2589
+High-income countries,OWID_HIC,1915,0
+High-income countries,OWID_HIC,1916,2153
+High-income countries,OWID_HIC,1917,475
+High-income countries,OWID_HIC,1918,0
+High-income countries,OWID_HIC,1920,0
+High-income countries,OWID_HIC,1922,417
+High-income countries,OWID_HIC,1923,203733
+High-income countries,OWID_HIC,1925,9999
+High-income countries,OWID_HIC,1927,79540
+High-income countries,OWID_HIC,1928,0
+High-income countries,OWID_HIC,1929,0
+High-income countries,OWID_HIC,1930,37376
+High-income countries,OWID_HIC,1931,11000
+High-income countries,OWID_HIC,1932,22641
+High-income countries,OWID_HIC,1933,0
+High-income countries,OWID_HIC,1934,0
+High-income countries,OWID_HIC,1935,257592
+High-income countries,OWID_HIC,1936,75
+High-income countries,OWID_HIC,1939,59989
+High-income countries,OWID_HIC,1940,0
+High-income countries,OWID_HIC,1941,5304
+High-income countries,OWID_HIC,1943,23252
+High-income countries,OWID_HIC,1944,80573
+High-income countries,OWID_HIC,1945,22559
+High-income countries,OWID_HIC,1946,3884
+High-income countries,OWID_HIC,1947,35020
+High-income countries,OWID_HIC,1948,337375
+High-income countries,OWID_HIC,1949,173
+High-income countries,OWID_HIC,1951,12746
+High-income countries,OWID_HIC,1952,1026
+High-income countries,OWID_HIC,1953,143932
+High-income countries,OWID_HIC,1954,200
+High-income countries,OWID_HIC,1955,26582
+High-income countries,OWID_HIC,1956,170
+High-income countries,OWID_HIC,1958,35
+High-income countries,OWID_HIC,1959,63
+High-income countries,OWID_HIC,1960,2003000
+High-income countries,OWID_HIC,1961,0
+High-income countries,OWID_HIC,1962,30000
+High-income countries,OWID_HIC,1963,18
+High-income countries,OWID_HIC,1964,98861
+High-income countries,OWID_HIC,1965,50803
+High-income countries,OWID_HIC,1966,29179
+High-income countries,OWID_HIC,1967,17683
+High-income countries,OWID_HIC,1968,70566
+High-income countries,OWID_HIC,1969,80
+High-income countries,OWID_HIC,1971,2355193
+High-income countries,OWID_HIC,1972,450
+High-income countries,OWID_HIC,1973,3783
+High-income countries,OWID_HIC,1974,73
+High-income countries,OWID_HIC,1975,1560
+High-income countries,OWID_HIC,1976,250228
+High-income countries,OWID_HIC,1977,386465
+High-income countries,OWID_HIC,1978,605516
+High-income countries,OWID_HIC,1979,5000
+High-income countries,OWID_HIC,1980,429690
+High-income countries,OWID_HIC,1981,81156
+High-income countries,OWID_HIC,1982,8150
+High-income countries,OWID_HIC,1983,31364
+High-income countries,OWID_HIC,1984,9594
+High-income countries,OWID_HIC,1985,1482275
+High-income countries,OWID_HIC,1986,48585
+High-income countries,OWID_HIC,1987,37083
+High-income countries,OWID_HIC,1988,25
+High-income countries,OWID_HIC,1989,6187
+High-income countries,OWID_HIC,1990,18236
+High-income countries,OWID_HIC,1991,36615
+High-income countries,OWID_HIC,1992,2003
+High-income countries,OWID_HIC,1993,23309
+High-income countries,OWID_HIC,1994,36377
+High-income countries,OWID_HIC,1995,576595
+High-income countries,OWID_HIC,1996,3500
+High-income countries,OWID_HIC,1997,91215
+High-income countries,OWID_HIC,1998,2705
+High-income countries,OWID_HIC,1999,235337
+High-income countries,OWID_HIC,2000,52313
+High-income countries,OWID_HIC,2001,11961
+High-income countries,OWID_HIC,2002,10209
+High-income countries,OWID_HIC,2003,25014
+High-income countries,OWID_HIC,2004,68186
+High-income countries,OWID_HIC,2005,32075
+High-income countries,OWID_HIC,2006,16138
+High-income countries,OWID_HIC,2007,109897
+High-income countries,OWID_HIC,2008,11964
+High-income countries,OWID_HIC,2009,228437
+High-income countries,OWID_HIC,2010,2972284
+High-income countries,OWID_HIC,2011,686097
+High-income countries,OWID_HIC,2012,50669
+High-income countries,OWID_HIC,2013,25694
+High-income countries,OWID_HIC,2014,596319
+High-income countries,OWID_HIC,2015,681499
+High-income countries,OWID_HIC,2016,480425
+High-income countries,OWID_HIC,2017,8561
+High-income countries,OWID_HIC,2018,27280
+High-income countries,OWID_HIC,2019,2144
+High-income countries,OWID_HIC,2020,234496
+High-income countries,OWID_HIC,2021,13550
+High-income countries,OWID_HIC,2022,893
+High-income countries,OWID_HIC,2023,6671
+High-income countries,OWID_HIC,2024,171931
+High-income countries,OWID_HIC,2025,207
+Honduras,HND,1982,500
+Honduras,HND,2007,1883
+Honduras,HND,2009,50136
+Hungary,HUN,2013,1800
+Iceland,ISL,1976,6
+Iceland,ISL,2000,199
+Iceland,ISL,2023,3665
+India,IND,1905,0
+India,IND,1934,0
+India,IND,1950,0
+India,IND,1956,219
+India,IND,1966,0
+India,IND,1967,52272
+India,IND,1970,200
+India,IND,1975,0
+India,IND,1980,40
+India,IND,1984,10900
+India,IND,1986,30
+India,IND,1988,20003766
+India,IND,1991,54383
+India,IND,1993,30525
+India,IND,1997,156500
+India,IND,1999,477894
+India,IND,2001,6321812
+India,IND,2002,200
+India,IND,2004,654512
+India,IND,2005,156622
+India,IND,2011,575200
+India,IND,2013,59350
+India,IND,2015,570
+India,IND,2016,10808
+India,IND,2021,3010
+Indonesia,IDN,1913,0
+Indonesia,IDN,1914,20
+Indonesia,IDN,1917,0
+Indonesia,IDN,1924,11250
+Indonesia,IDN,1927,50
+Indonesia,IDN,1928,0
+Indonesia,IDN,1932,3440
+Indonesia,IDN,1936,865
+Indonesia,IDN,1938,5630
+Indonesia,IDN,1943,16096
+Indonesia,IDN,1950,50
+Indonesia,IDN,1958,3361
+Indonesia,IDN,1965,15000
+Indonesia,IDN,1967,18511
+Indonesia,IDN,1968,0
+Indonesia,IDN,1969,6532
+Indonesia,IDN,1971,6891
+Indonesia,IDN,1976,476755
+Indonesia,IDN,1977,4000
+Indonesia,IDN,1979,86395
+Indonesia,IDN,1980,20000
+Indonesia,IDN,1981,2682
+Indonesia,IDN,1982,23817
+Indonesia,IDN,1983,204
+Indonesia,IDN,1984,5372
+Indonesia,IDN,1985,7
+Indonesia,IDN,1987,32101
+Indonesia,IDN,1989,22893
+Indonesia,IDN,1990,9311
+Indonesia,IDN,1991,17191
+Indonesia,IDN,1992,99604
+Indonesia,IDN,1994,260663
+Indonesia,IDN,1995,91932
+Indonesia,IDN,1996,38638
+Indonesia,IDN,1997,3105
+Indonesia,IDN,1998,6948
+Indonesia,IDN,1999,16920
+Indonesia,IDN,2000,270108
+Indonesia,IDN,2001,12512
+Indonesia,IDN,2002,11845
+Indonesia,IDN,2003,3249
+Indonesia,IDN,2004,673731
+Indonesia,IDN,2005,105997
+Indonesia,IDN,2006,3215982
+Indonesia,IDN,2007,619496
+Indonesia,IDN,2008,10702
+Indonesia,IDN,2009,2850399
+Indonesia,IDN,2010,16464
+Indonesia,IDN,2011,95
+Indonesia,IDN,2012,7990
+Indonesia,IDN,2013,59188
+Indonesia,IDN,2015,12247
+Indonesia,IDN,2016,90600
+Indonesia,IDN,2017,8895
+Indonesia,IDN,2018,2634369
+Indonesia,IDN,2019,285551
+Indonesia,IDN,2020,1560
+Indonesia,IDN,2021,113651
+Indonesia,IDN,2022,2251243
+Indonesia,IDN,2023,7677
+Indonesia,IDN,2024,150209
+Indonesia,IDN,2025,908
+Iran,IRN,1903,0
+Iran,IRN,1909,0
+Iran,IRN,1911,0
+Iran,IRN,1923,0
+Iran,IRN,1925,0
+Iran,IRN,1929,1121
+Iran,IRN,1930,0
+Iran,IRN,1932,0
+Iran,IRN,1935,0
+Iran,IRN,1936,0
+Iran,IRN,1941,0
+Iran,IRN,1944,0
+Iran,IRN,1945,0
+Iran,IRN,1947,0
+Iran,IRN,1948,6000
+Iran,IRN,1950,0
+Iran,IRN,1953,0
+Iran,IRN,1956,0
+Iran,IRN,1957,15000
+Iran,IRN,1958,984
+Iran,IRN,1960,0
+Iran,IRN,1961,0
+Iran,IRN,1962,103000
+Iran,IRN,1965,0
+Iran,IRN,1968,84150
+Iran,IRN,1969,48300
+Iran,IRN,1970,10000
+Iran,IRN,1972,23458
+Iran,IRN,1976,0
+Iran,IRN,1977,421406
+Iran,IRN,1978,40052
+Iran,IRN,1979,20278
+Iran,IRN,1980,100
+Iran,IRN,1981,34000
+Iran,IRN,1983,7482
+Iran,IRN,1985,7080
+Iran,IRN,1986,1904
+Iran,IRN,1987,50
+Iran,IRN,1988,13030
+Iran,IRN,1989,1717
+Iran,IRN,1990,732400
+Iran,IRN,1991,1501
+Iran,IRN,1992,4050
+Iran,IRN,1993,5052
+Iran,IRN,1994,16641
+Iran,IRN,1997,223200
+Iran,IRN,1998,9290
+Iran,IRN,1999,7040
+Iran,IRN,2000,3015
+Iran,IRN,2001,1000
+Iran,IRN,2002,147156
+Iran,IRN,2003,297049
+Iran,IRN,2004,498
+Iran,IRN,2005,116888
+Iran,IRN,2006,168494
+Iran,IRN,2008,20715
+Iran,IRN,2009,269
+Iran,IRN,2010,4753
+Iran,IRN,2012,67307
+Iran,IRN,2013,5997
+Iran,IRN,2014,12580
+Iran,IRN,2017,211382
+Iran,IRN,2018,19013
+Iran,IRN,2019,25184
+Iran,IRN,2020,15075
+Iran,IRN,2021,297855
+Iran,IRN,2022,34865
+Iran,IRN,2023,304321
+Iran,IRN,2024,120
+Iraq,IRQ,1991,500
+Iraq,IRQ,2017,5969
+Israel,ISR,1903,0
+Italy,ITA,1905,22100
+Italy,ITA,1908,150000
+Italy,ITA,1914,669
+Italy,ITA,1915,0
+Italy,ITA,1920,0
+Italy,ITA,1930,10000
+Italy,ITA,1933,0
+Italy,ITA,1962,30000
+Italy,ITA,1968,55563
+Italy,ITA,1971,4220
+Italy,ITA,1972,450
+Italy,ITA,1976,250222
+Italy,ITA,1978,900
+Italy,ITA,1979,5000
+Italy,ITA,1980,407700
+Italy,ITA,1981,306
+Italy,ITA,1982,6000
+Italy,ITA,1983,21130
+Italy,ITA,1984,9585
+Italy,ITA,1990,2716
+Italy,ITA,1997,38100
+Italy,ITA,1998,905
+Italy,ITA,2002,9542
+Italy,ITA,2003,232
+Italy,ITA,2009,72000
+Italy,ITA,2012,25400
+Italy,ITA,2016,30173
+Italy,ITA,2017,2653
+Jamaica,JAM,1907,90000
+Japan,JPN,1901,24
+Japan,JPN,1905,177
+Japan,JPN,1909,2928
+Japan,JPN,1911,1266
+Japan,JPN,1914,1920
+Japan,JPN,1922,0
+Japan,JPN,1923,203733
+Japan,JPN,1925,9999
+Japan,JPN,1927,79540
+Japan,JPN,1930,26122
+Japan,JPN,1933,0
+Japan,JPN,1939,1489
+Japan,JPN,1943,23217
+Japan,JPN,1944,80573
+Japan,JPN,1945,22559
+Japan,JPN,1946,0
+Japan,JPN,1948,326000
+Japan,JPN,1952,556
+Japan,JPN,1960,0
+Japan,JPN,1961,0
+Japan,JPN,1964,35376
+Japan,JPN,1968,2781
+Japan,JPN,1973,27
+Japan,JPN,1974,73
+Japan,JPN,1978,4516
+Japan,JPN,1980,73
+Japan,JPN,1982,1100
+Japan,JPN,1983,105
+Japan,JPN,1984,9
+Japan,JPN,1987,22652
+Japan,JPN,1992,32
+Japan,JPN,1993,17877
+Japan,JPN,1994,1785
+Japan,JPN,1995,543187
+Japan,JPN,2000,7232
+Japan,JPN,2001,11261
+Japan,JPN,2003,21267
+Japan,JPN,2004,62183
+Japan,JPN,2005,4430
+Japan,JPN,2007,55228
+Japan,JPN,2008,918
+Japan,JPN,2009,25319
+Japan,JPN,2011,368952
+Japan,JPN,2013,8438
+Japan,JPN,2014,2657
+Japan,JPN,2016,419725
+Japan,JPN,2018,26995
+Japan,JPN,2019,460
+Japan,JPN,2021,8503
+Japan,JPN,2022,741
+Japan,JPN,2023,2254
+Japan,JPN,2024,169562
+Japan,JPN,2025,11
+Jordan,JOR,1927,0
+Kazakhstan,KAZ,1911,0
+Kazakhstan,KAZ,2003,36626
+Kazakhstan,KAZ,2024,67
+Kenya,KEN,1990,0
+Kenya,KEN,2004,0
+Kyrgyzstan,KGZ,1992,136806
+Kyrgyzstan,KGZ,1997,1230
+Kyrgyzstan,KGZ,2006,12050
+Kyrgyzstan,KGZ,2008,4197
+Kyrgyzstan,KGZ,2011,0
+Kyrgyzstan,KGZ,2015,16780
+Kyrgyzstan,KGZ,2017,5000
+Laos,LAO,2021,0
+Lebanon,LBN,1956,200
+Libya,LBY,1963,5375
+Low-income countries,OWID_LIC,1954,0
+Low-income countries,OWID_LIC,1956,2000
+Low-income countries,OWID_LIC,1961,0
+Low-income countries,OWID_LIC,1966,9110
+Low-income countries,OWID_LIC,1969,585
+Low-income countries,OWID_LIC,1972,15
+Low-income countries,OWID_LIC,1976,90000
+Low-income countries,OWID_LIC,1982,38000
+Low-income countries,OWID_LIC,1983,34503
+Low-income countries,OWID_LIC,1984,35
+Low-income countries,OWID_LIC,1988,2000
+Low-income countries,OWID_LIC,1989,50100
+Low-income countries,OWID_LIC,1990,8000
+Low-income countries,OWID_LIC,1991,47039
+Low-income countries,OWID_LIC,1992,311
+Low-income countries,OWID_LIC,1993,15
+Low-income countries,OWID_LIC,1994,150330
+Low-income countries,OWID_LIC,1996,3250
+Low-income countries,OWID_LIC,1997,0
+Low-income countries,OWID_LIC,1998,149753
+Low-income countries,OWID_LIC,1999,91960
+Low-income countries,OWID_LIC,2001,270
+Low-income countries,OWID_LIC,2002,102534
+Low-income countries,OWID_LIC,2003,1001
+Low-income countries,OWID_LIC,2004,106243
+Low-income countries,OWID_LIC,2005,2006
+Low-income countries,OWID_LIC,2006,2411
+Low-income countries,OWID_LIC,2008,17998
+Low-income countries,OWID_LIC,2009,24045
+Low-income countries,OWID_LIC,2010,1070
+Low-income countries,OWID_LIC,2012,3548
+Low-income countries,OWID_LIC,2013,3531
+Low-income countries,OWID_LIC,2015,93522
+Low-income countries,OWID_LIC,2016,590
+Low-income countries,OWID_LIC,2022,368627
+Low-income countries,OWID_LIC,2023,8292829
+Low-income countries,OWID_LIC,2025,2859733
+Lower-middle-income countries,OWID_LMC,1905,0
+Lower-middle-income countries,OWID_LMC,1909,0
+Lower-middle-income countries,OWID_LMC,1926,0
+Lower-middle-income countries,OWID_LMC,1929,800
+Lower-middle-income countries,OWID_LMC,1930,0
+Lower-middle-income countries,OWID_LMC,1931,0
+Lower-middle-income countries,OWID_LMC,1934,0
+Lower-middle-income countries,OWID_LMC,1935,25000
+Lower-middle-income countries,OWID_LMC,1939,7630
+Lower-middle-income countries,OWID_LMC,1941,0
+Lower-middle-income countries,OWID_LMC,1945,0
+Lower-middle-income countries,OWID_LMC,1950,0
+Lower-middle-income countries,OWID_LMC,1951,0
+Lower-middle-income countries,OWID_LMC,1952,0
+Lower-middle-income countries,OWID_LMC,1955,28
+Lower-middle-income countries,OWID_LMC,1956,419
+Lower-middle-income countries,OWID_LMC,1957,0
+Lower-middle-income countries,OWID_LMC,1960,0
+Lower-middle-income countries,OWID_LMC,1964,500
+Lower-middle-income countries,OWID_LMC,1966,20100
+Lower-middle-income countries,OWID_LMC,1967,133808
+Lower-middle-income countries,OWID_LMC,1968,2000
+Lower-middle-income countries,OWID_LMC,1969,551
+Lower-middle-income countries,OWID_LMC,1970,4220
+Lower-middle-income countries,OWID_LMC,1972,725000
+Lower-middle-income countries,OWID_LMC,1974,50200
+Lower-middle-income countries,OWID_LMC,1975,0
+Lower-middle-income countries,OWID_LMC,1977,1001
+Lower-middle-income countries,OWID_LMC,1980,240826
+Lower-middle-income countries,OWID_LMC,1981,2237
+Lower-middle-income countries,OWID_LMC,1982,500
+Lower-middle-income countries,OWID_LMC,1983,41436
+Lower-middle-income countries,OWID_LMC,1984,10912
+Lower-middle-income countries,OWID_LMC,1985,12038
+Lower-middle-income countries,OWID_LMC,1986,2780
+Lower-middle-income countries,OWID_LMC,1987,4000
+Lower-middle-income countries,OWID_LMC,1988,20305382
+Lower-middle-income countries,OWID_LMC,1989,2100
+Lower-middle-income countries,OWID_LMC,1990,292
+Lower-middle-income countries,OWID_LMC,1991,259337
+Lower-middle-income countries,OWID_LMC,1992,287934
+Lower-middle-income countries,OWID_LMC,1993,51010
+Lower-middle-income countries,OWID_LMC,1994,0
+Lower-middle-income countries,OWID_LMC,1995,69
+Lower-middle-income countries,OWID_LMC,1997,172213
+Lower-middle-income countries,OWID_LMC,1998,28766
+Lower-middle-income countries,OWID_LMC,1999,507194
+Lower-middle-income countries,OWID_LMC,2000,20268
+Lower-middle-income countries,OWID_LMC,2001,7237005
+Lower-middle-income countries,OWID_LMC,2002,166420
+Lower-middle-income countries,OWID_LMC,2003,2525
+Lower-middle-income countries,OWID_LMC,2004,697005
+Lower-middle-income countries,OWID_LMC,2005,5290131
+Lower-middle-income countries,OWID_LMC,2006,27477
+Lower-middle-income countries,OWID_LMC,2007,11270
+Lower-middle-income countries,OWID_LMC,2008,79517
+Lower-middle-income countries,OWID_LMC,2009,50148
+Lower-middle-income countries,OWID_LMC,2010,3708966
+Lower-middle-income countries,OWID_LMC,2011,785528
+Lower-middle-income countries,OWID_LMC,2012,4017
+Lower-middle-income countries,OWID_LMC,2013,263653
+Lower-middle-income countries,OWID_LMC,2014,22281
+Lower-middle-income countries,OWID_LMC,2015,6172354
+Lower-middle-income countries,OWID_LMC,2016,161698
+Lower-middle-income countries,OWID_LMC,2017,5000
+Lower-middle-income countries,OWID_LMC,2018,583636
+Lower-middle-income countries,OWID_LMC,2019,131049
+Lower-middle-income countries,OWID_LMC,2021,770475
+Lower-middle-income countries,OWID_LMC,2022,32994
+Lower-middle-income countries,OWID_LMC,2023,1201731
+Lower-middle-income countries,OWID_LMC,2024,85267
+Lower-middle-income countries,OWID_LMC,2025,1359924
+Malawi,MWI,1989,50100
+Malawi,MWI,2009,20736
+Malaysia,MYS,2004,5063
+Malaysia,MYS,2015,10
+Maldives,MDV,2004,27214
+Martinique,MTQ,2007,100
+Mexico,MEX,1911,22
+Mexico,MEX,1920,167
+Mexico,MEX,1932,2120
+Mexico,MEX,1937,0
+Mexico,MEX,1957,100
+Mexico,MEX,1959,200
+Mexico,MEX,1964,4000
+Mexico,MEX,1968,500
+Mexico,MEX,1973,390
+Mexico,MEX,1978,3850
+Mexico,MEX,1979,7535
+Mexico,MEX,1980,6360
+Mexico,MEX,1981,28
+Mexico,MEX,1982,217
+Mexico,MEX,1985,2130204
+Mexico,MEX,1987,3050
+Mexico,MEX,1989,350
+Mexico,MEX,1993,0
+Mexico,MEX,1995,67135
+Mexico,MEX,1997,17000
+Mexico,MEX,1999,137915
+Mexico,MEX,2003,178603
+Mexico,MEX,2010,25232
+Mexico,MEX,2011,152
+Mexico,MEX,2012,49011
+Mexico,MEX,2014,27381
+Mexico,MEX,2017,1456250
+Mexico,MEX,2018,3004
+Mexico,MEX,2020,24393
+Mexico,MEX,2021,21951
+Mexico,MEX,2022,35891
+Mongolia,MNG,1957,0
+Morocco,MAR,1909,0
+Morocco,MAR,1960,0
+Morocco,MAR,1969,0
+Morocco,MAR,2004,13465
+Morocco,MAR,2023,845674
+Mozambique,MOZ,2006,1476
+Myanmar,MMR,1930,0
+Myanmar,MMR,1941,0
+Myanmar,MMR,1991,160
+Myanmar,MMR,1995,0
+Myanmar,MMR,2004,15700
+Myanmar,MMR,2011,21277
+Myanmar,MMR,2012,1486
+Myanmar,MMR,2016,1152
+Myanmar,MMR,2025,1355104
+Nepal,NPL,1934,0
+Nepal,NPL,1966,20100
+Nepal,NPL,1980,240600
+Nepal,NPL,1988,301016
+Nepal,NPL,1993,285
+Nepal,NPL,2011,167949
+Nepal,NPL,2015,5642150
+Nepal,NPL,2022,30008
+Nepal,NPL,2023,336639
+Nepal,NPL,2025,83
+Netherlands,NLD,1992,20
+New Zealand,NZL,1929,0
+New Zealand,NZL,1931,11000
+New Zealand,NZL,1968,314
+New Zealand,NZL,1976,0
+New Zealand,NZL,1987,7025
+New Zealand,NZL,2010,300002
+New Zealand,NZL,2011,301845
+New Zealand,NZL,2013,13840
+New Zealand,NZL,2016,50
+Nicaragua,NIC,1930,0
+Nicaragua,NIC,1931,0
+Nicaragua,NIC,1951,0
+Nicaragua,NIC,1968,2000
+Nicaragua,NIC,1972,720000
+Nicaragua,NIC,1990,0
+Nicaragua,NIC,1992,6179
+Nicaragua,NIC,1998,238
+Nicaragua,NIC,2000,7477
+Nicaragua,NIC,2014,12281
+North America,OWID_NAM,1902,0
+North America,OWID_NAM,1906,84564
+North America,OWID_NAM,1907,90000
+North America,OWID_NAM,1910,0
+North America,OWID_NAM,1911,22
+North America,OWID_NAM,1915,0
+North America,OWID_NAM,1917,0
+North America,OWID_NAM,1918,0
+North America,OWID_NAM,1920,167
+North America,OWID_NAM,1925,0
+North America,OWID_NAM,1928,0
+North America,OWID_NAM,1930,0
+North America,OWID_NAM,1931,0
+North America,OWID_NAM,1932,2120
+North America,OWID_NAM,1933,0
+North America,OWID_NAM,1936,0
+North America,OWID_NAM,1937,0
+North America,OWID_NAM,1940,0
+North America,OWID_NAM,1946,0
+North America,OWID_NAM,1949,0
+North America,OWID_NAM,1951,0
+North America,OWID_NAM,1952,470
+North America,OWID_NAM,1955,0
+North America,OWID_NAM,1957,100
+North America,OWID_NAM,1959,200
+North America,OWID_NAM,1960,0
+North America,OWID_NAM,1964,4000
+North America,OWID_NAM,1965,139720
+North America,OWID_NAM,1968,2500
+North America,OWID_NAM,1971,2000
+North America,OWID_NAM,1972,720000
+North America,OWID_NAM,1973,4146
+North America,OWID_NAM,1975,1560
+North America,OWID_NAM,1976,4993008
+North America,OWID_NAM,1978,3850
+North America,OWID_NAM,1979,9575
+North America,OWID_NAM,1980,6360
+North America,OWID_NAM,1981,28
+North America,OWID_NAM,1982,33217
+North America,OWID_NAM,1983,7088
+North America,OWID_NAM,1985,2135204
+North America,OWID_NAM,1986,772679
+North America,OWID_NAM,1987,5344
+North America,OWID_NAM,1988,2050
+North America,OWID_NAM,1989,4422
+North America,OWID_NAM,1990,14759
+North America,OWID_NAM,1991,54655
+North America,OWID_NAM,1992,12474
+North America,OWID_NAM,1993,3240
+North America,OWID_NAM,1994,27225
+North America,OWID_NAM,1995,67135
+North America,OWID_NAM,1997,17017
+North America,OWID_NAM,1998,238
+North America,OWID_NAM,1999,138195
+North America,OWID_NAM,2000,32651
+North America,OWID_NAM,2001,1591102
+North America,OWID_NAM,2003,182328
+North America,OWID_NAM,2004,533
+North America,OWID_NAM,2005,751
+North America,OWID_NAM,2006,19999
+North America,OWID_NAM,2007,1984
+North America,OWID_NAM,2008,2103
+North America,OWID_NAM,2009,178754
+North America,OWID_NAM,2010,3725862
+North America,OWID_NAM,2011,552
+North America,OWID_NAM,2012,1371515
+North America,OWID_NAM,2013,572
+North America,OWID_NAM,2014,137695
+North America,OWID_NAM,2016,120
+North America,OWID_NAM,2017,1459851
+North America,OWID_NAM,2018,44840
+North America,OWID_NAM,2019,310
+North America,OWID_NAM,2020,29621
+North America,OWID_NAM,2021,724714
+North America,OWID_NAM,2022,68222
+North America,OWID_NAM,2024,6007
+North America,OWID_NAM,2025,29100
+North Macedonia,MKD,2016,100
+Oceania,OWID_OCE,1929,0
+Oceania,OWID_OCE,1931,11000
+Oceania,OWID_OCE,1951,0
+Oceania,OWID_OCE,1968,4604
+Oceania,OWID_OCE,1970,4020
+Oceania,OWID_OCE,1975,0
+Oceania,OWID_OCE,1976,0
+Oceania,OWID_OCE,1977,6506
+Oceania,OWID_OCE,1983,0
+Oceania,OWID_OCE,1985,0
+Oceania,OWID_OCE,1986,1000
+Oceania,OWID_OCE,1987,11025
+Oceania,OWID_OCE,1988,500
+Oceania,OWID_OCE,1989,2115
+Oceania,OWID_OCE,1990,2
+Oceania,OWID_OCE,1993,20291
+Oceania,OWID_OCE,1994,5025
+Oceania,OWID_OCE,1998,9867
+Oceania,OWID_OCE,1999,14100
+Oceania,OWID_OCE,2000,5000
+Oceania,OWID_OCE,2001,201
+Oceania,OWID_OCE,2002,6473
+Oceania,OWID_OCE,2005,200
+Oceania,OWID_OCE,2007,2384
+Oceania,OWID_OCE,2009,8591
+Oceania,OWID_OCE,2010,301128
+Oceania,OWID_OCE,2011,301845
+Oceania,OWID_OCE,2013,17169
+Oceania,OWID_OCE,2016,9820
+Oceania,OWID_OCE,2018,544300
+Oceania,OWID_OCE,2019,651
+Oceania,OWID_OCE,2022,1969
+Oceania,OWID_OCE,2023,16274
+Oceania,OWID_OCE,2024,85267
+Pakistan,PAK,1909,0
+Pakistan,PAK,1935,25000
+Pakistan,PAK,1945,0
+Pakistan,PAK,1955,0
+Pakistan,PAK,1972,5000
+Pakistan,PAK,1974,50200
+Pakistan,PAK,1981,2237
+Pakistan,PAK,1984,12
+Pakistan,PAK,1985,12038
+Pakistan,PAK,1986,750
+Pakistan,PAK,1990,290
+Pakistan,PAK,1991,204794
+Pakistan,PAK,1992,2300
+Pakistan,PAK,1997,10100
+Pakistan,PAK,1998,611
+Pakistan,PAK,2001,914292
+Pakistan,PAK,2002,155847
+Pakistan,PAK,2004,13148
+Pakistan,PAK,2005,5128309
+Pakistan,PAK,2008,75320
+Pakistan,PAK,2011,1000
+Pakistan,PAK,2013,200974
+Pakistan,PAK,2015,502675
+Pakistan,PAK,2016,142
+Pakistan,PAK,2019,130398
+Pakistan,PAK,2021,64100
+Pakistan,PAK,2022,0
+Pakistan,PAK,2023,939
+Panama,PAN,1991,20096
+Panama,PAN,2003,1415
+Papua New Guinea,PNG,1951,0
+Papua New Guinea,PNG,1970,4020
+Papua New Guinea,PNG,1983,0
+Papua New Guinea,PNG,1985,0
+Papua New Guinea,PNG,1986,1000
+Papua New Guinea,PNG,1987,4000
+Papua New Guinea,PNG,1990,0
+Papua New Guinea,PNG,1993,20200
+Papua New Guinea,PNG,1998,9867
+Papua New Guinea,PNG,2000,5000
+Papua New Guinea,PNG,2001,201
+Papua New Guinea,PNG,2002,5470
+Papua New Guinea,PNG,2005,200
+Papua New Guinea,PNG,2018,544300
+Papua New Guinea,PNG,2019,651
+Papua New Guinea,PNG,2022,1969
+Papua New Guinea,PNG,2023,16274
+Papua New Guinea,PNG,2024,5002
+Peru,PER,1913,0
+Peru,PER,1914,0
+Peru,PER,1939,0
+Peru,PER,1940,3500
+Peru,PER,1942,25
+Peru,PER,1943,0
+Peru,PER,1946,0
+Peru,PER,1947,0
+Peru,PER,1950,200
+Peru,PER,1953,1020
+Peru,PER,1958,0
+Peru,PER,1960,200
+Peru,PER,1966,108356
+Peru,PER,1968,420
+Peru,PER,1969,3216
+Peru,PER,1970,3231492
+Peru,PER,1972,1575000
+Peru,PER,1974,43674
+Peru,PER,1979,1100
+Peru,PER,1980,3000
+Peru,PER,1981,12271
+Peru,PER,1982,0
+Peru,PER,1983,0
+Peru,PER,1985,400
+Peru,PER,1986,8180
+Peru,PER,1990,100800
+Peru,PER,1991,47285
+Peru,PER,1993,145
+Peru,PER,1996,76722
+Peru,PER,1999,8130
+Peru,PER,2001,354098
+Peru,PER,2005,2505
+Peru,PER,2007,658331
+Peru,PER,2011,2681
+Peru,PER,2012,4435
+Peru,PER,2013,7084
+Peru,PER,2014,604
+Peru,PER,2016,11439
+Peru,PER,2018,9319
+Peru,PER,2019,4272
+Peru,PER,2021,19333
+Peru,PER,2022,602
+Peru,PER,2023,141
+Peru,PER,2024,9063
+Peru,PER,2025,639
+Philippines,PHL,1918,0
+Philippines,PHL,1925,0
+Philippines,PHL,1937,200
+Philippines,PHL,1948,0
+Philippines,PHL,1954,101
+Philippines,PHL,1955,2000
+Philippines,PHL,1960,0
+Philippines,PHL,1968,261
+Philippines,PHL,1970,200
+Philippines,PHL,1973,64
+Philippines,PHL,1976,181348
+Philippines,PHL,1977,60030
+Philippines,PHL,1983,1901
+Philippines,PHL,1985,175
+Philippines,PHL,1990,1632072
+Philippines,PHL,1994,271084
+Philippines,PHL,1995,0
+Philippines,PHL,1999,190
+Philippines,PHL,2002,73451
+Philippines,PHL,2009,392
+Philippines,PHL,2011,28
+Philippines,PHL,2012,353157
+Philippines,PHL,2013,3222224
+Philippines,PHL,2016,202
+Philippines,PHL,2017,58357
+Philippines,PHL,2019,712735
+Philippines,PHL,2020,4980
+Philippines,PHL,2022,650278
+Philippines,PHL,2023,820834
+Philippines,PHL,2024,24000
+Philippines,PHL,2025,1880073
+Poland,POL,1982,1050
+Portugal,PRT,1909,0
+Portugal,PRT,1964,1000
+Portugal,PRT,1969,80
+Portugal,PRT,1980,21900
+Portugal,PRT,1998,1100
+Puerto Rico,PRI,1918,0
+Puerto Rico,PRI,2020,5228
+Romania,ROU,1908,0
+Romania,ROU,1913,0
+Romania,ROU,1928,0
+Romania,ROU,1934,0
+Romania,ROU,1940,0
+Romania,ROU,1945,0
+Romania,ROU,1977,386300
+Romania,ROU,1990,700
+Romania,ROU,1991,5850
+Russia,RUS,1994,2342
+Russia,RUS,1995,750
+Russia,RUS,1999,11260
+Russia,RUS,2000,19108
+Russia,RUS,2003,1805
+Russia,RUS,2004,138
+Russia,RUS,2006,12040
+Russia,RUS,2007,25012
+Russia,RUS,2008,5235
+Russia,RUS,2025,169
+Rwanda,RWA,2002,1643
+Rwanda,RWA,2008,643
+Saint Lucia,LCA,2007,0
+Samoa,WSM,2009,5584
+Serbia,SRB,2010,27030
+Serbia and Montenegro,OWID_SRM,2002,100
+Seychelles,SYC,2004,4830
+Slovenia,SVN,1998,700
+Slovenia,SVN,2004,605
+Solomon Islands,SLB,1931,0
+Solomon Islands,SLB,1975,0
+Solomon Islands,SLB,1977,1001
+Solomon Islands,SLB,1988,500
+Solomon Islands,SLB,2007,2384
+Solomon Islands,SLB,2010,1126
+Solomon Islands,SLB,2013,3329
+Solomon Islands,SLB,2016,9770
+Somalia,SOM,2004,105083
+South Africa,ZAF,1969,1000
+South Africa,ZAF,1990,6
+South Africa,ZAF,1997,46
+South Africa,ZAF,2005,58
+South Africa,ZAF,2014,2002
+South America,OWID_SAM,1906,0
+South America,OWID_SAM,1913,0
+South America,OWID_SAM,1914,0
+South America,OWID_SAM,1920,0
+South America,OWID_SAM,1922,0
+South America,OWID_SAM,1923,0
+South America,OWID_SAM,1924,0
+South America,OWID_SAM,1928,0
+South America,OWID_SAM,1929,800
+South America,OWID_SAM,1936,0
+South America,OWID_SAM,1939,58500
+South America,OWID_SAM,1940,3500
+South America,OWID_SAM,1942,25
+South America,OWID_SAM,1943,35
+South America,OWID_SAM,1944,155000
+South America,OWID_SAM,1946,0
+South America,OWID_SAM,1947,0
+South America,OWID_SAM,1949,100173
+South America,OWID_SAM,1950,40200
+South America,OWID_SAM,1953,1075
+South America,OWID_SAM,1958,81
+South America,OWID_SAM,1960,2003200
+South America,OWID_SAM,1962,300
+South America,OWID_SAM,1965,20350
+South America,OWID_SAM,1966,111362
+South America,OWID_SAM,1967,121736
+South America,OWID_SAM,1968,420
+South America,OWID_SAM,1969,3216
+South America,OWID_SAM,1970,3322610
+South America,OWID_SAM,1971,2348973
+South America,OWID_SAM,1972,1575000
+South America,OWID_SAM,1974,43674
+South America,OWID_SAM,1976,20000
+South America,OWID_SAM,1977,40100
+South America,OWID_SAM,1979,12742
+South America,OWID_SAM,1980,3226
+South America,OWID_SAM,1981,12271
+South America,OWID_SAM,1982,0
+South America,OWID_SAM,1983,37724
+South America,OWID_SAM,1985,1527913
+South America,OWID_SAM,1986,32180
+South America,OWID_SAM,1987,155118
+South America,OWID_SAM,1989,2000
+South America,OWID_SAM,1990,107310
+South America,OWID_SAM,1991,48152
+South America,OWID_SAM,1992,1635
+South America,OWID_SAM,1993,3216
+South America,OWID_SAM,1994,37416
+South America,OWID_SAM,1995,20924
+South America,OWID_SAM,1996,107427
+South America,OWID_SAM,1997,57281
+South America,OWID_SAM,1998,20090
+South America,OWID_SAM,1999,1214063
+South America,OWID_SAM,2000,430
+South America,OWID_SAM,2001,354098
+South America,OWID_SAM,2002,727
+South America,OWID_SAM,2004,8538
+South America,OWID_SAM,2005,30150
+South America,OWID_SAM,2007,683947
+South America,OWID_SAM,2008,1754
+South America,OWID_SAM,2010,2671556
+South America,OWID_SAM,2011,2681
+South America,OWID_SAM,2012,28732
+South America,OWID_SAM,2013,17099
+South America,OWID_SAM,2014,513991
+South America,OWID_SAM,2015,722735
+South America,OWID_SAM,2016,400950
+South America,OWID_SAM,2018,9319
+South America,OWID_SAM,2019,5316
+South America,OWID_SAM,2021,21186
+South America,OWID_SAM,2022,8406
+South America,OWID_SAM,2023,127557
+South America,OWID_SAM,2024,9063
+South America,OWID_SAM,2025,11012
+South Korea,KOR,2016,29832
+South Korea,KOR,2017,5057
+Spain,ESP,1956,70
+Spain,ESP,1999,20
+Spain,ESP,2011,15300
+Sri Lanka,LKA,2004,1019306
+Sudan,SDN,1990,8000
+Sudan,SDN,1993,15
+Syria,SYR,2023,8012394
+Taiwan,TWN,1904,2349
+Taiwan,TWN,1906,25918
+Taiwan,TWN,1909,417
+Taiwan,TWN,1910,0
+Taiwan,TWN,1916,2153
+Taiwan,TWN,1917,475
+Taiwan,TWN,1922,417
+Taiwan,TWN,1930,1254
+Taiwan,TWN,1935,257592
+Taiwan,TWN,1936,75
+Taiwan,TWN,1941,5304
+Taiwan,TWN,1946,3884
+Taiwan,TWN,1951,12746
+Taiwan,TWN,1959,63
+Taiwan,TWN,1963,18
+Taiwan,TWN,1964,62485
+Taiwan,TWN,1986,46
+Taiwan,TWN,1999,108918
+Taiwan,TWN,2002,500
+Taiwan,TWN,2006,42
+Taiwan,TWN,2010,96
+Taiwan,TWN,2013,1616
+Taiwan,TWN,2016,525
+Taiwan,TWN,2018,285
+Taiwan,TWN,2022,140
+Taiwan,TWN,2024,2369
+Taiwan,TWN,2025,27
+Tajikistan,TJK,2000,6000
+Tajikistan,TJK,2002,1550
+Tajikistan,TJK,2004,180
+Tajikistan,TJK,2006,15427
+Tajikistan,TJK,2007,7003
+Tajikistan,TJK,2010,7840
+Tajikistan,TJK,2011,0
+Tajikistan,TJK,2012,2531
+Tajikistan,TJK,2015,7976
+Tajikistan,TJK,2016,155
+Tajikistan,TJK,2021,100
+Tajikistan,TJK,2023,2205
+Tajikistan,TJK,2025,4020
+Tanzania,TZA,1964,500
+Tanzania,TZA,2000,791
+Tanzania,TZA,2001,700
+Tanzania,TZA,2002,2000
+Tanzania,TZA,2004,0
+Tanzania,TZA,2005,5000
+Tanzania,TZA,2016,139601
+Thailand,THA,1995,0
+Thailand,THA,2004,67007
+Thailand,THA,2011,16
+Thailand,THA,2014,17523
+Thailand,THA,2025,2351
+Tonga,TON,1977,5505
+Tonga,TON,2009,507
+Trinidad and Tobago,TTO,1997,17
+Tunisia,TUN,1957,0
+Turkey,TUR,1900,0
+Turkey,TUR,1903,60000
+Turkey,TUR,1912,18195
+Turkey,TUR,1914,51700
+Turkey,TUR,1924,1140
+Turkey,TUR,1925,6129
+Turkey,TUR,1928,209
+Turkey,TUR,1934,0
+Turkey,TUR,1935,0
+Turkey,TUR,1938,800
+Turkey,TUR,1939,585068
+Turkey,TUR,1940,0
+Turkey,TUR,1941,0
+Turkey,TUR,1942,0
+Turkey,TUR,1943,5000
+Turkey,TUR,1944,0
+Turkey,TUR,1945,0
+Turkey,TUR,1946,0
+Turkey,TUR,1949,355
+Turkey,TUR,1950,0
+Turkey,TUR,1951,150
+Turkey,TUR,1952,250
+Turkey,TUR,1953,50000
+Turkey,TUR,1957,119
+Turkey,TUR,1964,13100
+Turkey,TUR,1966,109520
+Turkey,TUR,1967,326073
+Turkey,TUR,1968,20200
+Turkey,TUR,1969,350
+Turkey,TUR,1970,84241
+Turkey,TUR,1971,88665
+Turkey,TUR,1975,53372
+Turkey,TUR,1976,225056
+Turkey,TUR,1977,0
+Turkey,TUR,1978,2645
+Turkey,TUR,1979,1000
+Turkey,TUR,1983,834137
+Turkey,TUR,1984,750073
+Turkey,TUR,1985,579
+Turkey,TUR,1986,21103
+Turkey,TUR,1992,348850
+Turkey,TUR,1995,160240
+Turkey,TUR,1996,26006
+Turkey,TUR,1998,1591306
+Turkey,TUR,1999,1584792
+Turkey,TUR,2000,24080
+Turkey,TUR,2001,611
+Turkey,TUR,2002,252327
+Turkey,TUR,2003,290930
+Turkey,TUR,2004,36916
+Turkey,TUR,2005,3044
+Turkey,TUR,2010,3600
+Turkey,TUR,2011,43164
+Turkey,TUR,2014,324
+Turkey,TUR,2017,360
+Turkey,TUR,2019,1453
+Turkey,TUR,2020,86604
+Turkey,TUR,2022,306
+Turkey,TUR,2023,16107494
+Turkey,TUR,2024,1717
+Turkey,TUR,2025,1749
+Turkmenistan,TKM,2000,0
+USSR,OWID_USS,1902,142652
+USSR,OWID_USS,1911,0
+USSR,OWID_USS,1923,0
+USSR,OWID_USS,1930,208
+USSR,OWID_USS,1946,0
+USSR,OWID_USS,1948,0
+USSR,OWID_USS,1949,0
+USSR,OWID_USS,1952,0
+USSR,OWID_USS,1966,100000
+USSR,OWID_USS,1976,0
+USSR,OWID_USS,1983,14000
+USSR,OWID_USS,1984,20100
+USSR,OWID_USS,1985,8080
+USSR,OWID_USS,1986,230058
+USSR,OWID_USS,1988,1642000
+USSR,OWID_USS,1989,12051
+USSR,OWID_USS,1990,24508
+USSR,OWID_USS,1991,256500
+Uganda,UGA,1966,5510
+Uganda,UGA,1988,2000
+Uganda,UGA,1990,0
+Uganda,UGA,1994,50000
+Uganda,UGA,2016,590
+United Kingdom,GBR,1990,0
+United Kingdom,GBR,2007,4501
+United States,USA,1906,84564
+United States,USA,1915,0
+United States,USA,1925,0
+United States,USA,1933,0
+United States,USA,1940,0
+United States,USA,1946,0
+United States,USA,1949,0
+United States,USA,1952,470
+United States,USA,1959,0
+United States,USA,1960,0
+United States,USA,1964,0
+United States,USA,1965,0
+United States,USA,1971,2000
+United States,USA,1973,11
+United States,USA,1975,1560
+United States,USA,1983,1553
+United States,USA,1986,179
+United States,USA,1987,2294
+United States,USA,1989,4072
+United States,USA,1990,150
+United States,USA,1991,100
+United States,USA,1992,426
+United States,USA,1993,3000
+United States,USA,1994,27225
+United States,USA,2000,25174
+United States,USA,2001,400
+United States,USA,2003,160
+United States,USA,2006,3529
+United States,USA,2008,2103
+United States,USA,2010,630
+United States,USA,2014,3250
+United States,USA,2016,120
+United States,USA,2019,150
+United States,USA,2022,12
+United States,USA,2025,0
+Upper-middle-income countries,OWID_UMC,1900,0
+Upper-middle-income countries,OWID_UMC,1902,142652
+Upper-middle-income countries,OWID_UMC,1903,60000
+Upper-middle-income countries,OWID_UMC,1905,0
+Upper-middle-income countries,OWID_UMC,1906,10000
+Upper-middle-income countries,OWID_UMC,1907,90000
+Upper-middle-income countries,OWID_UMC,1909,0
+Upper-middle-income countries,OWID_UMC,1910,0
+Upper-middle-income countries,OWID_UMC,1911,22
+Upper-middle-income countries,OWID_UMC,1912,18195
+Upper-middle-income countries,OWID_UMC,1913,112
+Upper-middle-income countries,OWID_UMC,1914,51720
+Upper-middle-income countries,OWID_UMC,1915,0
+Upper-middle-income countries,OWID_UMC,1917,0
+Upper-middle-income countries,OWID_UMC,1918,0
+Upper-middle-income countries,OWID_UMC,1920,167
+Upper-middle-income countries,OWID_UMC,1923,0
+Upper-middle-income countries,OWID_UMC,1924,12390
+Upper-middle-income countries,OWID_UMC,1925,7629
+Upper-middle-income countries,OWID_UMC,1927,133944
+Upper-middle-income countries,OWID_UMC,1928,209
+Upper-middle-income countries,OWID_UMC,1929,1121
+Upper-middle-income countries,OWID_UMC,1930,3256
+Upper-middle-income countries,OWID_UMC,1931,0
+Upper-middle-income countries,OWID_UMC,1932,5560
+Upper-middle-income countries,OWID_UMC,1933,150
+Upper-middle-income countries,OWID_UMC,1934,0
+Upper-middle-income countries,OWID_UMC,1935,0
+Upper-middle-income countries,OWID_UMC,1936,71441
+Upper-middle-income countries,OWID_UMC,1937,200
+Upper-middle-income countries,OWID_UMC,1938,6430
+Upper-middle-income countries,OWID_UMC,1939,585068
+Upper-middle-income countries,OWID_UMC,1940,67705
+Upper-middle-income countries,OWID_UMC,1941,32168
+Upper-middle-income countries,OWID_UMC,1942,135
+Upper-middle-income countries,OWID_UMC,1943,21096
+Upper-middle-income countries,OWID_UMC,1944,155000
+Upper-middle-income countries,OWID_UMC,1945,30
+Upper-middle-income countries,OWID_UMC,1946,0
+Upper-middle-income countries,OWID_UMC,1947,0
+Upper-middle-income countries,OWID_UMC,1948,13200
+Upper-middle-income countries,OWID_UMC,1949,105422
+Upper-middle-income countries,OWID_UMC,1950,40250
+Upper-middle-income countries,OWID_UMC,1951,149600
+Upper-middle-income countries,OWID_UMC,1952,4420
+Upper-middle-income countries,OWID_UMC,1953,51020
+Upper-middle-income countries,OWID_UMC,1954,134351
+Upper-middle-income countries,OWID_UMC,1955,2113
+Upper-middle-income countries,OWID_UMC,1956,0
+Upper-middle-income countries,OWID_UMC,1957,15219
+Upper-middle-income countries,OWID_UMC,1958,4391
+Upper-middle-income countries,OWID_UMC,1959,200
+Upper-middle-income countries,OWID_UMC,1960,1450
+Upper-middle-income countries,OWID_UMC,1961,0
+Upper-middle-income countries,OWID_UMC,1962,103454
+Upper-middle-income countries,OWID_UMC,1963,8675
+Upper-middle-income countries,OWID_UMC,1964,17100
+Upper-middle-income countries,OWID_UMC,1965,204070
+Upper-middle-income countries,OWID_UMC,1966,317876
+Upper-middle-income countries,OWID_UMC,1967,409088
+Upper-middle-income countries,OWID_UMC,1968,120561
+Upper-middle-income countries,OWID_UMC,1969,399324
+Upper-middle-income countries,OWID_UMC,1970,3417051
+Upper-middle-income countries,OWID_UMC,1971,95556
+Upper-middle-income countries,OWID_UMC,1972,1598458
+Upper-middle-income countries,OWID_UMC,1973,1294
+Upper-middle-income countries,OWID_UMC,1974,43674
+Upper-middle-income countries,OWID_UMC,1975,53372
+Upper-middle-income countries,OWID_UMC,1976,6060167
+Upper-middle-income countries,OWID_UMC,1977,531041
+Upper-middle-income countries,OWID_UMC,1978,46547
+Upper-middle-income countries,OWID_UMC,1979,1015156
+Upper-middle-income countries,OWID_UMC,1980,964917
+Upper-middle-income countries,OWID_UMC,1981,74875
+Upper-middle-income countries,OWID_UMC,1982,61544
+Upper-middle-income countries,OWID_UMC,1983,912624
+Upper-middle-income countries,OWID_UMC,1984,775545
+Upper-middle-income countries,OWID_UMC,1985,2214679
+Upper-middle-income countries,OWID_UMC,1986,1057035
+Upper-middle-income countries,OWID_UMC,1987,375528
+Upper-middle-income countries,OWID_UMC,1988,2978451
+Upper-middle-income countries,OWID_UMC,1989,295237
+Upper-middle-income countries,OWID_UMC,1990,2569942
+Upper-middle-income countries,OWID_UMC,1991,634824
+Upper-middle-income countries,OWID_UMC,1992,478268
+Upper-middle-income countries,OWID_UMC,1993,150918
+Upper-middle-income countries,OWID_UMC,1994,605238
+Upper-middle-income countries,OWID_UMC,1995,1363891
+Upper-middle-income countries,OWID_UMC,1996,5483431
+Upper-middle-income countries,OWID_UMC,1997,1033575
+Upper-middle-income countries,OWID_UMC,1998,3496639
+Upper-middle-income countries,OWID_UMC,1999,6022350
+Upper-middle-income countries,OWID_UMC,2000,2405977
+Upper-middle-income countries,OWID_UMC,2001,2462047
+Upper-middle-income countries,OWID_UMC,2002,570540
+Upper-middle-income countries,OWID_UMC,2003,4165875
+Upper-middle-income countries,OWID_UMC,2004,2275618
+Upper-middle-income countries,OWID_UMC,2005,863252
+Upper-middle-income countries,OWID_UMC,2006,3812813
+Upper-middle-income countries,OWID_UMC,2007,1278617
+Upper-middle-income countries,OWID_UMC,2008,47402968
+Upper-middle-income countries,OWID_UMC,2009,2934492
+Upper-middle-income countries,OWID_UMC,2010,254619
+Upper-middle-income countries,OWID_UMC,2011,275995
+Upper-middle-income countries,OWID_UMC,2012,2804999
+Upper-middle-income countries,OWID_UMC,2013,6824897
+Upper-middle-income countries,OWID_UMC,2014,2550590
+Upper-middle-income countries,OWID_UMC,2015,275096
+Upper-middle-income countries,OWID_UMC,2016,543172
+Upper-middle-income countries,OWID_UMC,2017,1996271
+Upper-middle-income countries,OWID_UMC,2018,2698229
+Upper-middle-income countries,OWID_UMC,2019,1530018
+Upper-middle-income countries,OWID_UMC,2020,150936
+Upper-middle-income countries,OWID_UMC,2021,545483
+Upper-middle-income countries,OWID_UMC,2022,3213597
+Upper-middle-income countries,OWID_UMC,2023,17977672
+Upper-middle-income countries,OWID_UMC,2024,203755
+Upper-middle-income countries,OWID_UMC,2025,1987508
+Uzbekistan,UZB,1992,50000
+Uzbekistan,UZB,2011,86
+Vanuatu,VUT,1990,2
+Vanuatu,VUT,1994,0
+Vanuatu,VUT,1999,14100
+Vanuatu,VUT,2002,1003
+Vanuatu,VUT,2024,80265
+Venezuela,VEN,1929,800
+Venezuela,VEN,1950,0
+Venezuela,VEN,1967,81536
+Venezuela,VEN,1980,186
+Venezuela,VEN,1986,1000
+Venezuela,VEN,1989,2000
+Venezuela,VEN,1997,4183
+Venezuela,VEN,2025,210
+Wallis and Futuna,WLF,1993,20
+West Germany,OWID_GFR,1978,235
+World,OWID_WRL,1900,0
+World,OWID_WRL,1901,24
+World,OWID_WRL,1902,142652
+World,OWID_WRL,1903,60000
+World,OWID_WRL,1904,3969
+World,OWID_WRL,1905,22277
+World,OWID_WRL,1906,120482
+World,OWID_WRL,1907,90000
+World,OWID_WRL,1908,150000
+World,OWID_WRL,1909,3345
+World,OWID_WRL,1910,0
+World,OWID_WRL,1911,1288
+World,OWID_WRL,1912,18195
+World,OWID_WRL,1913,112
+World,OWID_WRL,1914,54309
+World,OWID_WRL,1915,0
+World,OWID_WRL,1916,2153
+World,OWID_WRL,1917,475
+World,OWID_WRL,1918,0
+World,OWID_WRL,1920,167
+World,OWID_WRL,1922,417
+World,OWID_WRL,1923,203733
+World,OWID_WRL,1924,12390
+World,OWID_WRL,1925,17628
+World,OWID_WRL,1926,0
+World,OWID_WRL,1927,213484
+World,OWID_WRL,1928,209
+World,OWID_WRL,1929,1921
+World,OWID_WRL,1930,40632
+World,OWID_WRL,1931,11000
+World,OWID_WRL,1932,28201
+World,OWID_WRL,1933,150
+World,OWID_WRL,1934,0
+World,OWID_WRL,1935,282592
+World,OWID_WRL,1936,71516
+World,OWID_WRL,1937,200
+World,OWID_WRL,1938,6430
+World,OWID_WRL,1939,652687
+World,OWID_WRL,1940,67705
+World,OWID_WRL,1941,46172
+World,OWID_WRL,1942,135
+World,OWID_WRL,1943,44348
+World,OWID_WRL,1944,235573
+World,OWID_WRL,1945,22589
+World,OWID_WRL,1946,3884
+World,OWID_WRL,1947,35020
+World,OWID_WRL,1948,350575
+World,OWID_WRL,1949,105595
+World,OWID_WRL,1950,40250
+World,OWID_WRL,1951,162346
+World,OWID_WRL,1952,5446
+World,OWID_WRL,1953,194952
+World,OWID_WRL,1954,134551
+World,OWID_WRL,1955,28723
+World,OWID_WRL,1956,2589
+World,OWID_WRL,1957,15219
+World,OWID_WRL,1958,4426
+World,OWID_WRL,1959,263
+World,OWID_WRL,1960,2004450
+World,OWID_WRL,1961,0
+World,OWID_WRL,1962,133454
+World,OWID_WRL,1963,8693
+World,OWID_WRL,1964,116461
+World,OWID_WRL,1965,254873
+World,OWID_WRL,1966,376265
+World,OWID_WRL,1967,560579
+World,OWID_WRL,1968,193127
+World,OWID_WRL,1969,400540
+World,OWID_WRL,1970,3421271
+World,OWID_WRL,1971,2450749
+World,OWID_WRL,1972,2323923
+World,OWID_WRL,1973,5077
+World,OWID_WRL,1974,93947
+World,OWID_WRL,1975,54932
+World,OWID_WRL,1976,6400395
+World,OWID_WRL,1977,918507
+World,OWID_WRL,1978,652298
+World,OWID_WRL,1979,1020156
+World,OWID_WRL,1980,1635433
+World,OWID_WRL,1981,158268
+World,OWID_WRL,1982,509694
+World,OWID_WRL,1983,1019927
+World,OWID_WRL,1984,796086
+World,OWID_WRL,1985,3708992
+World,OWID_WRL,1986,1108400
+World,OWID_WRL,1987,416611
+World,OWID_WRL,1988,23285858
+World,OWID_WRL,1989,353624
+World,OWID_WRL,1990,2596470
+World,OWID_WRL,1991,977815
+World,OWID_WRL,1992,768516
+World,OWID_WRL,1993,225272
+World,OWID_WRL,1994,791945
+World,OWID_WRL,1995,1940555
+World,OWID_WRL,1996,5490181
+World,OWID_WRL,1997,1297003
+World,OWID_WRL,1998,3677863
+World,OWID_WRL,1999,6856841
+World,OWID_WRL,2000,2478558
+World,OWID_WRL,2001,9711283
+World,OWID_WRL,2002,849703
+World,OWID_WRL,2003,4194415
+World,OWID_WRL,2004,3147205
+World,OWID_WRL,2005,6187464
+World,OWID_WRL,2006,3858839
+World,OWID_WRL,2007,1399884
+World,OWID_WRL,2008,47512447
+World,OWID_WRL,2009,3237122
+World,OWID_WRL,2010,6936939
+World,OWID_WRL,2011,1747620
+World,OWID_WRL,2012,2863233
+World,OWID_WRL,2013,7117775
+World,OWID_WRL,2014,3169190
+World,OWID_WRL,2015,7222471
+World,OWID_WRL,2016,1185885
+World,OWID_WRL,2017,2009832
+World,OWID_WRL,2018,3309145
+World,OWID_WRL,2019,1663211
+World,OWID_WRL,2020,385432
+World,OWID_WRL,2021,1329508
+World,OWID_WRL,2022,3616111
+World,OWID_WRL,2023,27478903
+World,OWID_WRL,2024,460953
+World,OWID_WRL,2025,6207372
+Yemen,YEM,1991,40039
+Yemen Arab Republic,OWID_YAR,1941,8700
+Yemen Arab Republic,OWID_YAR,1982,401500
+Yugoslavia,OWID_YGS,1943,0
+Yugoslavia,OWID_YGS,1963,3300
+Yugoslavia,OWID_YGS,1967,21870
+Yugoslavia,OWID_YGS,1968,15030
+Yugoslavia,OWID_YGS,1969,286116
+Yugoslavia,OWID_YGS,1979,310180
+Yugoslavia,OWID_YGS,1980,5100
+Yugoslavia,OWID_YGS,1981,44
+Yugoslavia,OWID_YGS,1983,0
+Yugoslavia,OWID_YGS,1985,1516

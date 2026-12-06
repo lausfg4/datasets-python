@@ -1,0 +1,7 @@
+# Sismos e impacto social, 2015–2024
+
+Las tablas conservan los archivos originales. El notebook selecciona diez años completos y cruza cada indicador por país y año.
+
+- [USGS ComCat, eventos de magnitud 5 o superior](https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2015-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=5&eventtype=earthquake&orderby=time-asc). Cada fila representa un evento. Profundidad en km y coordenadas en grados.
+- EM-DAT, CRED/UCLouvain, procesado por Our World in Data. Series anuales por país para terremotos. [Personas afectadas](https://ourworldindata.org/grapher/natural-disasters-people-affected?impact=total_affected&metric=total_number&timespan=annual&type=earthquake), [heridos](https://ourworldindata.org/grapher/natural-disasters-people-affected?impact=injured&metric=total_number&timespan=annual&type=earthquake), [fallecidos](https://ourworldindata.org/grapher/natural-disasters-deaths?metric=total_number&timespan=annual&type=earthquake) y [daños como porcentaje del PIB](https://ourworldindata.org/grapher/natural-disasters-economic-damages?timespan=annual&type=earthquake). Los heridos forman parte de los afectados.
+- Banco Mundial, World Development Indicators. [Población total](https://data.worldbank.org/indicator/SP.POP.TOTL), [habitantes por km²](https://data.worldbank.org/indicator/EN.POP.DNST) y [población urbana en porcentaje](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS). Los CSV incluyen cuatro líneas de metadatos antes del encabezado.
